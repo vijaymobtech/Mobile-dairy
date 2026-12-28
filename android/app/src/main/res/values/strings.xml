@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Fault Diary</string>
+    <string name="title_activity_main">Fault Diary</string>
+    <string name="package_name">com.mobilerepairsolution.faultdiary</string>
+    <string name="custom_url_scheme">com.mobilerepairsolution.faultdiary</string>
+</resources>
