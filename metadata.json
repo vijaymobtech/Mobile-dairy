@@ -1,0 +1,6 @@
+{
+  "name": "Mobile Repair Solution — Fault Diary",
+  "description": "Offline-first modular fault diary for mobile hardware technicians with 1-tap fault tags, bench timer, plugin-ready custom fields, auto-migration, and JSON/CSV backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
